@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+._*
+.venv/
+venv/
+*.model
+*.pt
+*.log
+rmd17_raw/
+rmd17_data/

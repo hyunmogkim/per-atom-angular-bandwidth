@@ -1,0 +1,8 @@
+# Minimal requirement to reproduce all cross-seed transfer tables and CIs from cached arrays:
+numpy>=1.26,<3.0
+
+# Optional (required only for running MACE training, checkpoint inspection, or raw XYZ evaluation):
+# torch>=2.2
+# e3nn==0.4.4
+# ase>=3.23
+# mace-torch==0.3.16
