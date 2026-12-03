@@ -4,7 +4,7 @@
 Requires only NumPy and the cached per-frame, per-atom squared force error arrays
 `e_s{seed}_L{L}.npy` (shape: [1000 frames, 21 atoms], units: (eV/A)^2 summed over x,y,z).
 
-All bootstrap intervals use paired frame-level resampling (B = 2000, numpy default_rng(0))
+All bootstrap intervals use paired frame-level resampling (B = 20000, numpy default_rng(0))
 so that every number in the paper, poster, and repository comes from this single script.
 """
 from __future__ import annotations
@@ -15,7 +15,7 @@ from itertools import combinations, permutations
 import numpy as np
 
 LS = (1, 2, 3)
-N_BOOT = 2000
+N_BOOT = 20000
 RNG_SEED = 0
 
 
